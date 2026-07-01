@@ -1,0 +1,4 @@
+secrets.el
+.DS_Store
+*.elc
+.local/
